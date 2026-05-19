@@ -3,6 +3,13 @@
   "version": 2,
   "axioms": {},
   "rules": {
+    "pwn-rule": {
+      "level": "error",
+      "rule": {
+        "type": "pwn",
+        "options": {}
+      }
+    },
     "readme-file-exists" : {
       "level": "error",
       "rule": {
